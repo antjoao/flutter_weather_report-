@@ -1,0 +1,21 @@
+{
+  "name": "node_weather_report",
+  "version": "1.0.0",
+  "description": "Projeto de API metereológica em flutter com interface web.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/antjoao/node_weather_report.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/antjoao/node_weather_report/issues"
+  },
+  "homepage": "https://github.com/antjoao/node_weather_report#readme"
+}

@@ -1,0 +1,11 @@
+.barraPesquisa{
+    border-radius: 2px;
+    border: 2px solid black;
+    padding: 5px 10px;
+    display: inline-block;
+}
+
+.container{
+    text-align: center ;
+    margin-top: 50px;
+}

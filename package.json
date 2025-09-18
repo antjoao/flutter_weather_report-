@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/antjoao/node_weather_report/issues"
   },
-  "homepage": "https://github.com/antjoao/node_weather_report#readme"
+  "homepage": "https://github.com/antjoao/node_weather_report#readme",
+  "dependencies": {
+    "cors": "^2.8.5"
+  }
 }
